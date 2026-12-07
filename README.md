@@ -12,7 +12,6 @@ Datos de una encuesta a personal académico y no docente de instituciones de edu
 | Grupo DD de SmartPLS | 81 | — | 81 | Coeficientes estructurales de la Tabla 5 del manuscrito |
 | Grupo XX de SmartPLS | — | 58 | 58 | Resultados estructurales del grupo de Ecuador |
 
-Las salidas de AGING3 contienen dos estimaciones por país. La configuración de SmartPLS omitió la estimación de la muestra completa. De los 82 registros chilenos del CSV, uno quedó fuera de ambos grupos. En el orden del archivo corresponde al participante 122, contando desde la primera fila de datos. DD y XX son etiquetas del proyecto. Para contrastar estadísticamente los coeficientes entre países haría falta una prueba de diferencias entre grupos.
 
 ## Archivos
 
@@ -31,10 +30,3 @@ Las salidas de AGING3 contienen dos estimaciones por país. La configuración de
 - **Excel.** Abrir la hoja `DD` y consultar las filas 13 a 17 para localizar los cinco efectos directos que aparecen en el manuscrito.
 - **HTML.** Abrir los informes en un navegador desde una copia local de la carpeta `resultados/`. Conservar junto a los HTML las carpetas `AGING3_plsalgorithm.html-files/` y `boostrap.html-files/`. El primer nombre carece del sufijo `(1)` porque así lo referencia el propio informe.
 
-## Qué significa FECHA
-
-La columna registra el **mes de recolección informado**, con 51 casos en abril de 2025, 19 en mayo, 60 en junio y 10 en julio. Para 38 casos, la marca de tiempo del formulario registra marzo de 2025 y el investigador informó que la recolección fue en abril. En esos casos el CSV consigna abril con precisión mensual. En los otros 102 casos el mes coincide con el registrado por el formulario.
-
-## Alcance de la verificación
-
-Estos archivos permiten inspeccionar la base y cotejar los resultados con las salidas archivadas. Una reproducción desde los ítems requiere además la especificación del modelo de primer orden y el procedimiento con que se obtuvieron los puntajes empleados en la segunda etapa. La correspondencia exacta entre ambas etapas está pendiente de verificación.
